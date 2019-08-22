@@ -22,5 +22,17 @@ plo = pull origin
 
 pho = push origin
  ———————————————— 
-版权声明：本文为CSDN博主「ZhaoYingChao88」的原创文章，遵循CC 4.0 by-sa版权协议，转载请附上原文出处链接及本声明。
-原文链接：https://blog.csdn.net/ZYC88888/article/details/81740130
+git 别名的配置:
+配置 GIt 别名是使用 git config --global alias 命令来配置，比如 我想用 st 代表 status，name我们可以这样设置。
+git config --global alias.st status
+git config --global alias.co checkout
+git config --global alias.br branch
+git config --global alias.ci commit
+git config --global alias.st status
+git config --global alias.pl  pull --rebase
+git config --global alias.lg "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %C(bold blue)%s%Creset %Cgreen(%cr) <%an>%Creset' --abbrev-commit --date=relative"
+git config --global alias.lga "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %C(bold blue)%s%Creset %Cgreen(%cr) <%an>%Creset' --abbrev-commit --date=relative --author xujun"
+git config --global alias.last "log -1"
+ ———————————————— 
+因此在配置别名的时候，如果指定 --system ，将会对所有的用户生效。
+指定 --global 的时候，会对当前用户生效。 没有指定 --system 或者 --global 的时候，只在当前仓库生效
